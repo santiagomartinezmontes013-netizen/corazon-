@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Ti ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .contenedor {
+      background: rgba(255, 255, 255, 0.85);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 300px;
+    }
+
+    .corazon {
+      font-size: 90px;
+      cursor: pointer;
+      animation: latido 1.2s infinite;
+      user-select: none;
+    }
+
+    @keyframes latido {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    .frase {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #d6336c;
+      min-height: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor">
+    <div class="corazon" onclick="mostrarFrase()">❤️</div>
+    <div class="frase" id="frase">
+      Presiona el corazón 💗
+    </div>
+  </div>
+
+  <script>
+    const frases = [
+      "Eres mi lugar seguro 💕",
+      "Te pienso más de lo que imaginas 🥺",
+      "Contigo todo se siente mejor 💖",
+      "Si te sonrío, es porque te amo 💘",
+      "Mi día mejora solo con hablar contigo 💫",
+      "Eres lo más b
